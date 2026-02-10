@@ -1,6 +1,7 @@
 
 Personas: Timmie Blicken
 He is a 19 year old caucasian boy from a middle class family who is well off. He has never struggled for materials and doesn't want to let his parents down as they are funding his college tuition.
+
 <img width="121" height="183" alt="Screenshot 2026-02-10 at 2 04 53 PM" src="https://github.com/user-attachments/assets/5fc14ca9-ee3f-47c9-9335-97b272803350" />
 
 
@@ -15,6 +16,7 @@ Timmie has a speech class where he will have to talk in front of the class. He i
 Persona:
 Sam Walker, 22 year old undergraduate at Michigan State
 He is a student in his last year finishing his degree in communications. He has completed most of his coursework, and he is at the peak of his degree. He is in his last year and is aiming towards the last tests and speeches he needs to do. 
+
 <img width="161" height="138" alt="Screenshot 2026-02-10 at 2 05 54 PM" src="https://github.com/user-attachments/assets/b6e95678-f5ff-49b6-8f83-d24c0be7d91c" />
 
 
@@ -25,6 +27,7 @@ Sam has a huge speech coming up and he would really like to ace it. The problem 
 
 Kenneth Darnold, 28 year old masters student at USC
 He is a current student returning to College after a cool career, and wants to finish his masters degree. He would like to finish his degree in philosophy so that he can graduate with a masters to further his degree. He is progressing very well after coming back to school and is going at a good pace.
+
 <img width="223" height="189" alt="Screenshot 2026-02-10 at 2 06 20 PM" src="https://github.com/user-attachments/assets/d8eeaa5c-049f-43cc-86f0-4e62c3e81404" />
 
 
@@ -44,6 +47,7 @@ Goals:
 Take English notes from her class and put them into an easily studyable guide format.
 Make the workflow of creating cheat sheets easier, rather than having to translate them at the same time, and then take notes.
 Reference study guides with each other to learn English effectively and efficiently.
+
 <img width="138" height="207" alt="Screenshot 2026-02-10 at 2 06 42 PM" src="https://github.com/user-attachments/assets/aa34ab71-9160-4d61-b2e4-8c5fc4c10c5e" />
 
 
@@ -60,7 +64,8 @@ Demographic: He is a 22-year-old student currently taking advanced courses in pa
 Goals: Create a reference sheet that compares syntax for parallel frameworks
 Needs: A way to import existing code snippets directly into a template
 Pain Points: Handwriting notes is too slow and messy
-Why: He needs a reference sheet that he can use to remind himself of the syntax of the framework he is working with, without having to go through a lot of effort 
+Why: He needs a reference sheet that he can use to remind himself of the syntax of the framework he is working with, without having to go through a lot of effort.
+ 
 <img width="250" height="250" alt="Screenshot 2026-02-10 at 2 06 58 PM" src="https://github.com/user-attachments/assets/09cf2a8e-96e3-4659-a6bd-b427b9d3525a" />
 
 
@@ -83,6 +88,7 @@ Goal: Create easy-to-follow inputs that allow for graphing and visualizing mathe
 Painpoints: abstract mathematical definitions, technical proficiency
 
 Henry is an art student that recently decided to refine his mathematical skills and is currently in a Calculus 2 class. However, he has trouble with the abstract mathematical definitions and the complexity of variables within the course content. He usually prefers visuals and graphs to be drawn for each concept in his notes. As a result, the best measure would be a feature where he could easily draw graphs according to the concept and function without much technical knowledge or inputting of information.
+
 <img width="211" height="331" alt="Screenshot 2026-02-10 at 2 07 15 PM" src="https://github.com/user-attachments/assets/db61a620-5a75-46ee-a877-f79b7dce01ea" />
 
 
