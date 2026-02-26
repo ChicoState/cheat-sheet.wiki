@@ -3,6 +3,7 @@
 ## Introduction
 
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+
 Cheat Sheet Generator is a web application meant to streamline the process of creating cheat sheets for students. This includes generating and formatting cheat sheets for their classes, allowing for specialization for different classes. A math class requires different syntax than a history class would and Cheat Sheet Generator will deliver on that.
 
 ## Methods
