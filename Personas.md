@@ -8,14 +8,12 @@ Timmie is a 19 year old caucasian student from a middle-class family who is well
 # Persona 2 - Sam Walker
 <img width="277" height="231" alt="Screenshot 2026-03-04 at 12 02 33 PM" src="https://github.com/user-attachments/assets/370edb00-d5c4-4008-a0a4-d5707ba5030b" />
 
-
 Sam Walker is a 22-year-old undergraduate at Michigan State and is in his last year, finishing his degree in communications. He is aiming towards the last tests and speeches he needs to do. 
 
 # Persona 3 - Ashley Santos
-A 20-year-old Undergraduate student at California State University, Chico, from the Philippines. Ashley loves studying English classes; however, she struggles with translating the articles she is given and any notes as well due to being a new international student. She desires a way to be able to easily create notes and cheat sheets based on her work so that she can easily translate them later on without having to do it all at once. She can then use these cheat sheets to reference each other and learn English more quickly.
+<img width="173" height="257" alt="Screenshot 2026-03-08 at 2 49 27 PM" src="https://github.com/user-attachments/assets/0d7c40eb-f48a-41e7-9046-c86eeb2f1352" />
 
-
-
+A 20-year-old Undergraduate student at California State University, Chico, from the Philippines. Ashley loves studying English classes; however, she struggles with translating the articles she is given and any notes as well due to being a new international student. She desires a way to be able to easily create notes and cheat sheets based on her work.
 
 # Persona 4 - David Jones
 <img width="310" height="308" alt="Screenshot 2026-03-04 at 12 12 46 PM" src="https://github.com/user-attachments/assets/3f4eff62-2ca7-4e3b-9c16-f2f2c4497ef3" />
