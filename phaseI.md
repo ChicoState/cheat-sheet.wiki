@@ -15,7 +15,7 @@ One of such rivals in our competitive analysis Venngage was first selected by ou
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Through competitive analysis, our team discovered that the main demographic for our users was mainly students. When preparing for exams or general studying, students prepare materials such as cheat sheets to help them succeed. Therefore, creating a product that focuses on efficiency allows students to spend more time on their studies than on the lengthy process of creating their cheat sheets. We found that other platforms also complete this by creating easy-to-follow visualizations of cheat sheets, allowing students to quickly follow their material.
 
 ## Conclusions
 
