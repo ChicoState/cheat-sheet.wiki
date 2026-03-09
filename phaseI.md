@@ -15,11 +15,13 @@ One of such rivals in our competitive analysis Venngage was first selected by ou
 
 ## Findings
 
-Through competitive analysis, our team discovered that the main demographic for our users was mainly students. When preparing for exams or general studying, students prepare materials such as cheat sheets to help them succeed. Therefore, creating a product that focuses on efficiency allows students to spend more time on their studies than on the lengthy process of creating their cheat sheets. We found that other platforms also complete this by creating easy-to-follow visualizations of cheat sheets, allowing students to quickly follow their material.
+Through competitive analysis, our team discovered that the main demographic for our users was mainly students. When preparing for exams or general studying, students prepare materials such as cheat sheets to help them succeed. Therefore, creating a product that focuses on efficiency allows students to spend more time on their studies than on the lengthy process of creating their cheat sheets. We found that other platforms also address this by creating easy-to-follow cheat sheet visualizations, allowing students to quickly review the material.
+
+From our Heuristic Evaluation, our team found that Venngage performed very well in all categories. Their platform specializes in using artificial intelligence to generate visuals using prompts provided by the user, which allows for user to quickly and efficiently create their own cheat sheets in minutes. However, Venngage suffered from the issue being primarily a graphic design as well as being a paid service over time. For example, university students already spend most of their finances on their tuition. It is most likely not worth it to pay for other services in order to save. Once Venngage generates its Cheat Sheet, users more than often have to edit the cheat sheet to fill their needs. This forces the user to spend more time having to organize their cheat sheet, which defeats the purpose of being efficient. 
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Based on the Heuristic Evaluation, we discovered that allowing users to quickly format their cheat sheet and quickly format their ideas into material that is easy to follow was the most efficient solution. Allows users to have more freedom and creativity over their cheat sheet allows users to experience less frustration as they no longer have to second-guess if their generator would provide the correct information. Keeping our service free as well provides students with more resources for free.
 
 ## Caveats
 
