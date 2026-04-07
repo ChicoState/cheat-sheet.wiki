@@ -25,6 +25,7 @@ You are now at the core Cheat Sheet Generator interface.
 Step 5: Processing (Far Right)
 
 The application transitions to the "Generating your Cheat Sheet..." screen. A loading spinner indicates that the backend is currently parsing data or templates for your Chemistry guide. You have the option to "CANCEL" if you realize you picked the wrong subject, but for this scenario, you wait for the process to complete.
+
 Step 6: Editing and Final Review (Bottom Right)
 
 The generator completes, and you are moved to the Editor/Preview interface.
