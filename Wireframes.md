@@ -3,12 +3,15 @@
 Step 1: The Landing Page (Top Center)
 
 The journey begins at the Cheat Sheet Generator landing page. As a returning user, you are presented with two primary paths: uploading an existing document or creating a new one from scratch. You click the "Create your own" icon to start the manual generation process. Since you aren't logged in yet, you click "Sign in" at the bottom.
+
 Step 2: Authentication (Middle Left)
 
 You are directed to the Login or Sign up wireframe. You enter your credentials into the email and password fields and hit the "Sign In" button. This ensures your progress is saved to the cheat-sheet database you’ve been developing.
+
 Step 3: User Dashboard (Middle Left Edge)
 
 Once authenticated, you land on the Welcome User dashboard. This serves as your central hub. To move forward with your goal, you click the "Cheat Sheet" button in the center of the menu, which triggers the generation flow.
+
 Step 4: Configuration & Subject Selection (Middle Right)
 
 You are now at the core Cheat Sheet Generator interface.
