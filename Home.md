@@ -13,7 +13,7 @@
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](Wireframes/)
+* [Wireframes](Wireframes/) - work in progress, not sure how to explain the frames
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
