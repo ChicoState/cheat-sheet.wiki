@@ -4,7 +4,7 @@
 
 ## UX Team Members
 
-* **[David Gomes](https://github.com/ChicoState/ux-Davictory2003)** - Created the David Jones persona, contributed to the persona and scenarios, sketch, competitive analysis, and heuristic evaluation.
+* **[David Gomes](https://github.com/ChicoState/ux-Davictory2003)** - Created the David Jones persona and scenario, contributed to the persona and scenarios, sketch, competitive analysis, and heuristic evaluation.
 * **[Jenner Hilton](https://github.com/ChicoState/ux-Jenner0Hilton)** - Created Timmie Blicken, wrote 5-6 of the user stories/scenarios, contributed to the heuristic evaluation, competitive analysis, executive summary, sketch, and wireframe.
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
