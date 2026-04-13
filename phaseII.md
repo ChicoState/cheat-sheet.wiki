@@ -7,7 +7,8 @@ Cheat Sheet Generator
 
 ## Methods
 
-For our continuation, we have continued on to improve our wireframes and make it more complete than before. 
+To advance the development of the Cheat Sheet Generator, we focused on the iterative improvement and completion of our initial wireframes to create a more comprehensive prototype. The primary research method utilized was a Peer Cognitive Walkthrough, which served as the foundation for identifying key points of friction and overall structural weaknesses.
+
 
 ## Findings
 Based on our Peer Cognitive Walkthrough, our team identified key points to improve the overall strength of our wireframe. During the walkthrough, our users reported that our team's wireframe was vague and lacked clear pathways to other pages of our product, making it difficult to understand how to navigate between pages because the gray bars we provided did not show the navigation well enough. Additionally, users reported that the UI within each page of our product did not clearly show what each icon and button was doing. The users also noted that our main UI for creating and/or editing cheat sheets and attaching images was unclear to them, suggesting that our tools were not indicating their uses well. This showed that our product made it difficult for users to understand how to use the core features of our product.
