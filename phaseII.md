@@ -10,7 +10,7 @@ Cheat Sheet Generator
 For our continuation, we have continued on to improve our wireframes and make it more complete than before. 
 
 ## Findings
-Based on our methods, our team was able to identify key points related to improving the overall strength of our wireframe 
+Based on our methods, our team was able to identify key points related to improving the overall strength of our wireframe. 
 
 ## Conclusions
 working
