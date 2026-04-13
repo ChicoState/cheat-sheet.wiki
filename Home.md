@@ -4,7 +4,7 @@
 
 ## UX Team Members
 
-* **[David Gomes](https://github.com/ChicoState/ux-Davictory2003)** - Created the David Jones persona and scenario, contributed to the persona and scenarios, sketch, competitive analysis, and heuristic evaluation.
+* **[David Gomes](https://github.com/ChicoState/ux-Davictory2003)** - Created the David Jones persona and scenario, contributed to the persona and scenarios page, sketch, competitive analysis, and heuristic evaluation. Wrote the persona and scenarios page of phase 1 and the wireframe page for phase 2.
 * **[Jenner Hilton](https://github.com/ChicoState/ux-Jenner0Hilton)** - Created Timmie Blicken, wrote 5-6 of the user stories/scenarios, contributed to the heuristic evaluation, competitive analysis, executive summary, sketch, and wireframe.
 * **[Elian Ramirez](https://github.com/ChicoState/ux-eramirez38)** - Contributed to user stories and scenarios, created the final sketch of the product, contributed to the wireframe, heuristic evaluation, and competitive analysis. Wrote findings and conclusions of phase 1 and phase 2. 
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
