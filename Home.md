@@ -33,12 +33,10 @@
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
-
-[Full phase II report](phaseII/)
-
 * Peer Cognitive Walkthrough revealed that our UI was **flawed** in terms of **navigation** and the **functionality** of our tools. 
 * The wire
+
+[Full phase II report](phaseII/)
 
 # Phase III: Prototypes and User Testing
 
