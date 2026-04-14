@@ -1,6 +1,6 @@
 # Cheat Sheet Generator
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Cheat Sheet Generator is a general purpose Cheat Sheet Generator for the everyday student who needs a tool to make in-depth effective cheat sheets for various subjects.
 
 ## UX Team Members
 
