@@ -35,8 +35,8 @@
 
 **Executive Summary**
 
-* Peer Cognitive Walkthrough revealed that our UI was **flawed** in terms of **navigation** and the **functionality** of our tools. 
-* The wire
+* Peer Cognitive Walkthrough revealed that our UI was **flawed** in terms of **navigation** and the **clarity** of our tools. 
+* * Users struggled 
 
 [Full phase II report](phaseII/)
 
