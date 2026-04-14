@@ -31,6 +31,8 @@
 
 [Full phase I report](phaseI/)
 
+# Phase II: Refining interaction and designing wireframes
+
 **Executive Summary**
 
 * Peer Cognitive Walkthrough revealed that our UI was **flawed** in terms of **navigation** and the **functionality** of our tools. 
