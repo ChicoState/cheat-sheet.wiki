@@ -1,7 +1,7 @@
 # Phase II: Refining interaction and designing wireframes
 
 ## Introduction
-This version adds drag and drop organization, smooth multi class selection of over ten different mathematical topics, and real time LaTeX preview with split pane capabilities. We made an effort to emphasize a smooth user experience, including automated PDF creation, customizable column structure, and powerful local auto saving capabilities. This step will make the process of creating complex and formula intensive reference sheets a smooth, visually reactive, and highly personalized experience on the part of students.  
+This version added drag and drop organization, smooth multi class selection of over ten different mathematical topics, and real time LaTeX preview with split pane capabilities. We made an effort to emphasize a smooth user experience, including automated PDF creation, customizable column structure, and powerful local auto saving capabilities. This step makes the process of creating complex and formula intensive reference sheets a smooth, visually reactive, and highly personalized experience on the part of students.  
 
 Cheat Sheet Generator 
 
