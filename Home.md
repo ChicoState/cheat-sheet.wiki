@@ -38,7 +38,7 @@
 * Peer Cognitive Walkthrough revealed that our UI was **flawed** in terms of **navigation** and the **clarity** of our tools. 
 * Users struggled to **navigate** between pages and **understand the purpose** of buttons and editing tools
 * * To address this, we **redesigned navigation** flow, **clarified** elements of the UI, and **improved** the editor interface,
-* These changes improve usability and align the product more closely with the expectations of our users
+* These changes **improve usability** and align the product more closely with the **expectations** of our users
 
 
 [Full phase II report](phaseII/)
