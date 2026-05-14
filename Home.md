@@ -47,8 +47,11 @@ Cheat Sheet Generator is a general purpose Cheat Sheet Generator for the everyda
 
 **Executive Summary**
 
-* **Prototype** to allow for people to walk through our project for testing
-* Users during the **User Test** found our **Prototype** easy to **navigate** and **concluded** it was an effective tool for making cheat sheets however most users **preferred** their own methods to making cheat sheets 
+Our take aways
+* Our **Prototype** allowed people to walk through our project during testing
+* Users during the **User Test** found our **Prototype** easy to **navigate** and **concluded** it was an effective tool for making cheat sheets however most users **preferred** their own methods to making cheat sheets
+* Some features that **users** suggested included was image and graph integration as **users** found it difficult to manage.  
+* In the end our study found that the **core** layout generation and the organized output should remain as is, as the **User Test** revealed the only changes needed were linked to functionality.
 
 
 [Full phase III report](phaseIII/)
