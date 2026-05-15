@@ -14,7 +14,7 @@ Cheat Sheet Generator is a general purpose Cheat Sheet Generator for the everyda
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](Wireframes/)
-* [Prototype](Prototypes/)
+* [Prototype](https://www.figma.com/proto/dQZfnkZSprlbBPFTKAP8oY/Prototype?node-id=3091-3435&p=f&t=2vT5h0z9Eg69Rc6l-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3091%3A3435&show-proto-sidebar=1)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
