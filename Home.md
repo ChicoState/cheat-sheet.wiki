@@ -15,7 +15,7 @@ Cheat Sheet Generator is a general purpose Cheat Sheet Generator for the everyda
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](Wireframes/)
 * [Prototype](https://www.figma.com/proto/dQZfnkZSprlbBPFTKAP8oY/Prototype?node-id=3091-3435&p=f&t=2vT5h0z9Eg69Rc6l-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3091%3A3435&show-proto-sidebar=1)
-* [Protocol](Protocol%20Script%20-%20Elian,%20Jenner,%20Leo,%20David.pdf)
+* [Protocol](https://www.flipsnack.com/5DF8B76F8D6/protocol-script-elian-jenner-leo-david)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
